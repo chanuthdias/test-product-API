@@ -15,5 +15,9 @@
   "bugs": {
     "url": "https://github.com/chanuthdias/test-product-API/issues"
   },
-  "homepage": "https://github.com/chanuthdias/test-product-API#readme"
+  "homepage": "https://github.com/chanuthdias/test-product-API#readme",
+  "dependencies": {
+    "axios": "^1.9.0",
+    "cheerio": "^1.0.0"
+  }
 }
