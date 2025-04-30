@@ -1,0 +1,27 @@
+{
+    "products": [
+        {
+            "id": 0,
+            "name": "OCH 026 – High Back Chair",
+            "color": [
+                {
+                    "c1": "blue",
+                    "c2": "black",
+                    "c3": "red",
+                    "c4": "brown"
+                }
+            ],
+            "price": 24775.00,
+            "quantity": 5,
+            "description": "A charmingly designed high back chair developed using soft fabric to give you satisfying seating comfort. The neatly tufted lines together with round armrests will bring a pleasing appearance.",
+            "image": [
+                {
+                    "i1": "https://damro.lk/wp-content/uploads/2020/01/OCH-026-2-548x450.jpg",
+                    "i2": "https://damro.lk/wp-content/uploads/2020/01/OCH-026-Black-1-548x450.jpg",
+                    "i3": "https://damro.lk/wp-content/uploads/2020/01/OCH-026-Red-1-548x450.jpg",
+                    "i4": "https://damro.lk/wp-content/uploads/2020/01/OCH026-548x450.jpg"
+                }
+            ]
+        }
+    ]
+}

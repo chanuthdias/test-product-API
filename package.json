@@ -1,0 +1,19 @@
+{
+  "name": "test-product-api",
+  "version": "1.0.0",
+  "description": "chair product api",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chanuthdias/test-product-API.git"
+  },
+  "author": "chanuth dias",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chanuthdias/test-product-API/issues"
+  },
+  "homepage": "https://github.com/chanuthdias/test-product-API#readme"
+}
